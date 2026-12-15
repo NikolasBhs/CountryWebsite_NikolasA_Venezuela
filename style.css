@@ -54,6 +54,11 @@ nav a:hover{
     border-radius: 10px;
 }
 
+#arepas{
+    width:450px;
+    height:600px;
+}
+
 #footer{
     background-color: darkblue;
     color: white;
