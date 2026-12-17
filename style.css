@@ -54,15 +54,9 @@ nav a:hover{
     border-radius: 35px;
 }
 
-#food{
-    width:450px;
-    height:500px;
-}
-
-#arepas{
-    width:300px;
-    height:400px;
-    border-radius:35px;
+.smallphoto{
+    width: 25%;
+    border-radius: 35px;
 }
 
 #footer{
